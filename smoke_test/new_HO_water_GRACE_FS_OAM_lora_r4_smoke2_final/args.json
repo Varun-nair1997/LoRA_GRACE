@@ -1,0 +1,35 @@
+{
+  "checkpoint_dir": "models/new_GRACE_FS_OAM/GRACE-FS-OAM_28Feb25",
+  "data_dir": "data/new_HO_water_composition_GRACE_2L_SMAX_OMAT_large/new_splits",
+  "train_file": "new_train.pkl.gz",
+  "val_file": "new_val.pkl.gz",
+  "runs_dir": "runs",
+  "name": "new_HO_water_GRACE_FS_OAM_lora_r4_smoke2_final",
+  "mode": "lora",
+  "param_dtype": "float64",
+  "targets": [
+    "E/reducing_"
+  ],
+  "rank": 4,
+  "alpha": 8.0,
+  "no_train_shift": false,
+  "epochs": 2,
+  "batch_size": 8,
+  "lr": 0.002,
+  "energy_weight": 1.0,
+  "forces_weight": 10.0,
+  "adapt_elements": [
+    "H",
+    "O"
+  ],
+  "no_energy_shift": false,
+  "monitor": [],
+  "n_shift_structures": 200,
+  "max_buckets": 4,
+  "jit": false,
+  "gpu": false,
+  "seed": 42,
+  "early_stopping_patience": 20,
+  "early_stopping_min_delta": 0.1,
+  "heartbeat_file": "new_last_epoch.txt"
+}

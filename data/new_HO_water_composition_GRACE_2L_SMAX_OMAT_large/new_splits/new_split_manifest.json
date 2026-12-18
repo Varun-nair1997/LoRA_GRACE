@@ -1,0 +1,22 @@
+{
+  "kind": "new_GRACE_LoRA_EXTXYZ_splits",
+  "raw_dataset_name": "HO_water-composition_GRACE-2L-SMAX-OMAT-large.extxyz",
+  "raw_dataset_path": "/Users/vvn/Documents/Codex/2026-12-16/hell/GRACE-LoRA-H2O/github_new_GRACE_FS_OAM_H2O/data/new_HO_water_composition_GRACE_2L_SMAX_OMAT_large/HO_water-composition_GRACE-2L-SMAX-OMAT-large.extxyz",
+  "n_structures": 6404,
+  "n_atoms": 93885,
+  "fractions": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15000000000000005
+  },
+  "counts": {
+    "train": 4483,
+    "val": 961,
+    "test": 960
+  },
+  "seed": 42,
+  "raw_source_split_counts": {
+    "train": 5743,
+    "test": 661
+  }
+}

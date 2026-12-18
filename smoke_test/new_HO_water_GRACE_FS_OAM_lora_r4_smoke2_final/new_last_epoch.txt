@@ -1,0 +1,7 @@
+training started @ 2026-12-17T17:53:23.077972+01:00
+last epoch @ 2026-12-17T17:59:09.953592+01:00
+elapsed_cpu_wall_time_s: 346.876
+status: completed
+epoch: 2
+validation_force_mae_meV_A: 1318.64391350
+epochs_without_considerable_improvement: 0

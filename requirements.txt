@@ -1,0 +1,44 @@
+# GRACE -> GRACE-OFF LoRA POC
+# Target: MacBook Pro M4 Pro (Apple Silicon), Python 3.11, pip + venv only (no conda, no uv)
+# Also installs on Linux/WSL (CUDA) for development, via the platform markers below.
+#
+# Setup:
+#   python3 pipeline.py setup-env      (creates .venv and installs everything)
+#
+# This H2O adaptation is CPU-only.  The launcher caps TensorFlow at five configured
+# compute workers (four intra-op + one inter-op).
+
+# --- GRACE + GRACE-OFF (models, gracemaker trainer, grace_models CLI, ASE calculator) ---
+tensorpotential==0.6.2.1
+
+# --- TensorFlow CPU backend ---
+# tf-keras must match the TensorFlow minor version.
+tensorflow==2.19.1
+tf-keras==2.19.0
+
+# --- Data handling / atomistics ---
+ase>=3.23
+numpy<3.0
+pandas<3.0
+scipy
+h5py            # reading the SPICE dataset (HDF5)
+pyarrow         # reading the MPtrj materials shards (parquet)
+rdkit           # SMILES -> 3D organic conformers
+
+# --- LoRA ---
+# Nothing to install: PEFT/loralib are PyTorch-only; the adapters are custom TensorFlow code.
+
+# --- Analysis (optional) ---
+matplotlib
+jupyterlab
+plotly
+
+# --- AMSTools validation runtime ---
+# The exact AMSTools source is vendored under vendor/amstools and imported directly by
+# scripts/validate_h2o_amstools.py.  It is deliberately not installed as an editable package:
+# upstream's version metadata requires its original .git directory, which a drag-and-drop
+# HPC transfer does not retain.
+phonopy
+ruamel.yaml
+spglib
+scikit-image

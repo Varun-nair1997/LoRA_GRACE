@@ -1,0 +1,20 @@
+{
+  "mode": "lora",
+  "rank": 4,
+  "alpha": 8.0,
+  "trainable_params": 1768,
+  "total_params": 72980,
+  "val_before": {
+    "e_mae_meV_atom": 3314.241290441091,
+    "f_mae_meV_A": 1837.6961584943238
+  },
+  "val_best_f_mae_meV_A": 1318.6439134951588,
+  "best_epoch": 2,
+  "epochs_completed": 2,
+  "early_stopping_patience": 20,
+  "early_stopping_min_delta_meV_A": 0.1,
+  "stopped_early": false,
+  "training_started_at": "2026-12-17T17:53:23.077972+01:00",
+  "cpu_threads": 4,
+  "train_time_s": 311.35552858305164
+}

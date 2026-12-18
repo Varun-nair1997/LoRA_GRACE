@@ -1,0 +1,10 @@
+{
+  "kind": "new_base_GRACE_model",
+  "model_name": "GRACE-FS-OAM",
+  "published_directory_name": "GRACE-FS-OAM_28Feb25",
+  "source_repository": "https://huggingface.co/AMS-ICAMS-RUB/grace-foundation-models",
+  "saved_model_archive": "models/GRACE-FS-OAM-model.tar.gz",
+  "checkpoint_archive": "checkpoints/GRACE-FS-OAM-checkpoint.tar.gz",
+  "saved_model_archive_sha256": "76ed080c52955a58f823a64612b8f487c5dc124df5683c7756d2a3cc2a56a467",
+  "checkpoint_archive_sha256": "880f243f45931fb5dbb6083b913ae646b05bfc3d7fa3d9ba80286bc27e4151c9"
+}

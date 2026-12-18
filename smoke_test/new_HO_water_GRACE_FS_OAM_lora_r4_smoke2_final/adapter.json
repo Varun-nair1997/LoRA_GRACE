@@ -1,0 +1,29 @@
+{
+  "format": "grace-lora-adapter/1",
+  "base_checkpoint_dir": "/Users/vvn/Documents/Codex/2026-12-16/hell/GRACE-LoRA-H2O/models/new_GRACE_FS_OAM/GRACE-FS-OAM_28Feb25",
+  "base_model": "GRACE-FS-OAM_28Feb25",
+  "weights_file": "best_trainable_state.npz",
+  "rank": 4,
+  "alpha": 8.0,
+  "targets": [
+    "E/reducing_A",
+    "E/reducing_AA",
+    "E/reducing_AAA",
+    "E/reducing_AAAA"
+  ],
+  "elements": [
+    "H",
+    "O"
+  ],
+  "element_rows": [
+    28,
+    51
+  ],
+  "energy_shifts": {
+    "H": -3.2889116667759413,
+    "O": -1.6444558333879709
+  },
+  "shift_variables": [],
+  "trainable_params": 1768,
+  "size_bytes": 16302
+}
